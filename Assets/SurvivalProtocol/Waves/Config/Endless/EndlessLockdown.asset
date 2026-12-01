@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b52ea73fa5b9d4d936793fa4e30a2c, type: 3}
+  m_Name: EndlessLockdown
+  m_EditorClassIdentifier: 
+  Description: 
+  LevelDescription: "\u65E0\u5C3D\u5C01\u9501"
+  PreviewImage: {fileID: 829322774, guid: d8d11ebe3025bfa4286046370e627327, type: 3}
+  MapConfig: {fileID: 11400000, guid: 4a1c238115b0efb449b8947ad7d66d98, type: 2}
+  StageConfig: {fileID: 11400000, guid: 30c296c74ed55c748bd5b8796b3c2030, type: 2}
+  WaveEncounter: {fileID: 11400000, guid: b1d7701840e5f104187d37a2bec79483, type: 2}

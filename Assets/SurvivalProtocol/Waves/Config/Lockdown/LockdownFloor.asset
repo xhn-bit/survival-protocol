@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad3136d190f95954498e19d21de8936f, type: 3}
+  m_Name: LockdownFloor
+  m_EditorClassIdentifier: 
+  tiles:
+  - sprite: {fileID: 21300000, guid: 8b756528f393e8e4c823de31bea0f549, type: 3}
+    weight: 12
+  - sprite: {fileID: 21300000, guid: 7ca8197ee5ee7fb4eae8a2313c5e8278, type: 3}
+    weight: 1
+  Width: 48
+  Height: 40
+  PropCount: 0

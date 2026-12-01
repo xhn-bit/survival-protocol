@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cf75c43d11083c4da4a291d87558b3f, type: 3}
+  m_Name: LockdownEncounter
+  m_EditorClassIdentifier: 
+  Waves:
+  - Spawns: {fileID: 11400000, guid: 30c296c74ed55c748bd5b8796b3c2030, type: 2}
+    Objective: {fileID: 5539172015116757719, guid: 097fc9edffac0d24ea8f250a44f9543d, type: 3}
+    DurationSeconds: 15
+    Reward: 45
+  - Spawns: {fileID: 11400000, guid: 4b7440b24b8ff2f468ca5ea5828ce579, type: 2}
+    Objective: {fileID: 6508545133567529072, guid: a679aa99966a9504b9ad41c14fe9adb5, type: 3}
+    DurationSeconds: 15
+    Reward: 80
+  ArenaHalfExtents: {x: 14, y: 10}
+  ArenaBoundaryMaterial: {fileID: 2100000, guid: fff09f8dc1b008940b427572df4ababc, type: 2}
+  PreparationSeconds: 2
+  RepairPrice: 10
+  RepairHealth: 25
+  Shop:
+    Catalog:
+    - Weapon: {fileID: 11400000, guid: abd82ca459543d44381184eae7c83a4b, type: 2}
+      DisplayName: "\u8109\u51B2\u5203"
+      Price: 6
+    - Weapon: {fileID: 11400000, guid: 86cd5d3608ccf2646bb6967f5d512260, type: 2}
+      DisplayName: "\u53CC\u5411\u5C04\u51FB"
+      Price: 7
+    - Weapon: {fileID: 11400000, guid: 412f4fff1b06a0f45968f22b7c6dba9a, type: 2}
+      DisplayName: "\u8DF3\u5F39"
+      Price: 8
+    - Weapon: {fileID: 11400000, guid: 8921953ecf81c04419c62627f0d6fa22, type: 2}
+      DisplayName: "\u4EA4\u53C9\u706B\u529B"
+      Price: 8
+    - Weapon: {fileID: 11400000, guid: f8816309ba4018a4a88bbc95822b31ca, type: 2}
+      DisplayName: "\u73AF\u7ED5\u65E0\u4EBA\u673A"
+      Price: 9
+    - Weapon: {fileID: 11400000, guid: 588bdde5bef9f5646baf089c0ffc543d, type: 2}
+      DisplayName: "\u8109\u51B2\u73AF"
+      Price: 8
+    RefreshPrice: 4
+    RefreshIncrease: 2
+    FallbackWeaponPrice: 8
+    UseFixedSeed: 0
+    Seed: 2718
+  FixedPhysicsHz: 120
+  FilterEnemySensors: 1
+  UseCrowdSeparation: 1
+  CrowdMovement: 2
+  ContactDrivenMelee: 1
+  PhysicsJobsEnemyThreshold: 2000
+  PlayerStats: {fileID: 11400000, guid: 4bc339572b7f1f8408c52327ccd34d22, type: 2}
+  RunStats: {fileID: 11400000, guid: 055b856c9b45e18459c288223c3025c1, type: 2}
+  Pool: {fileID: 11400000, guid: 52af97b42e2615f48803c999102a7193, type: 2}
+  ClearBuffs: {fileID: 11400000, guid: c9fad04c3c29afc44b54cdc6d36fac82, type: 2}
+  Win: {fileID: 11400000, guid: 342c5ed9afc9857488cb0d3c16eecbe4, type: 2}
+  LoadMenu: {fileID: 11400000, guid: 2c417d4655a919a4c9849633bcae11d0, type: 2}
+  MainMenu: {fileID: 11400000, guid: b3f67b1ac22c71c4aa11485a5aeb3592, type: 2}

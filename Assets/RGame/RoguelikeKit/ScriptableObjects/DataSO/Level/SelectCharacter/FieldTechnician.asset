@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e27c86dbd6a826d4b8f5d24bc42a5efb, type: 3}
+  m_Name: FieldTechnician
+  m_EditorClassIdentifier: 
+  Description: "\u8D77\u59CB\u751F\u547D +20 \xB7 \u8FDE\u9501\u7535\u5F27\u6700\u591A\u547D\u4E2D\u4E09\u4E2A\u76EE\u6807"
+  CharacterName: "\u7EF4\u4FEE\u5458"
+  CharacterImage: {fileID: -1203496354, guid: 3792fb77881597d48b6be8561d4a7ec7, type: 3}
+  BeginSkillImage: {fileID: 21300000, guid: f45435d8254660f4faf197f0ea051f87, type: 3}
+  CharacterPrefab: {fileID: 8247350134429154361, guid: 52a568612aa7d654488f6ba04413d6d4, type: 3}
+  SellingPrice: 0

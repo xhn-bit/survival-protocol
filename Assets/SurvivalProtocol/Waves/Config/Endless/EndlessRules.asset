@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfceaedff20eded408a52ef6056621af, type: 3}
+  m_Name: EndlessRules
+  m_EditorClassIdentifier: 
+  SurvivalSeconds: 30
+  SurvivalWavesPerBoss: 2
+  SecondsPerTier: 15
+  InitialSpawnsPerSecond: 0.75
+  AdditionalSpawnsPerTier: 0.16
+  MaxSpawnsPerSecond: 4.5
+  ActiveEnemyLimit: 96
+  StartingSupply: 18
+  BossSupply: 42
+  Enemies:
+  - PoolKey: Slime
+    UnlockSeconds: 0
+  - PoolKey: Bat
+    UnlockSeconds: 30
+  - PoolKey: EyeBall
+    UnlockSeconds: 60
+  - PoolKey: Gear
+    UnlockSeconds: 120
+  Bosses:
+  - {fileID: 6508545133567529072, guid: a679aa99966a9504b9ad41c14fe9adb5, type: 3}
+  - {fileID: 5539172015116757719, guid: 81a1b8d2b5ee0a040b5622abcf33f1a6, type: 3}
+  Finish: {fileID: 11400000, guid: d86dc3257faac834ba7006982d2cc1dd, type: 2}
